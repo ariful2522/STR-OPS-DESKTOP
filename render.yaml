@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: str-ops-v2-api
+    runtime: docker
+    rootDir: apps/desktop-v2/server
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 8787
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: HOSTAWAY_BASE_URL
+        value: https://api.hostaway.com
+      - key: HOSTAWAY_TOKEN
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini

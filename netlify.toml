@@ -1,0 +1,6 @@
+[build]
+  command = "npm run build:web"
+  publish = "apps/desktop-v2/web-dist"
+
+[build.environment]
+  NODE_VERSION = "20"

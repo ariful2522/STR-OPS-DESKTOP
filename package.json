@@ -1,0 +1,28 @@
+{
+  "name": "str-ops-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "STR operations desktop app (Electron + React + TypeScript)",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @str-ops/desktop",
+    "dev:map-hub": "npm run dev -w @str-ops/ai-property-map-hub",
+    "build": "npm run build -w @str-ops/desktop",
+    "dev:web": "npm run dev:web -w @str-ops/desktop-v2",
+    "build:web": "npm run build:web -w @str-ops/desktop-v2",
+    "preview:web": "npm run preview:web -w @str-ops/desktop-v2",
+    "build:map-hub": "npm run build -w @str-ops/ai-property-map-hub",
+    "typecheck": "npm run typecheck -w @str-ops/desktop",
+    "typecheck:web": "npm run typecheck -w @str-ops/desktop-v2",
+    "typecheck:map-hub": "npm run typecheck -w @str-ops/ai-property-map-hub",
+    "predeploy:map-hub": "npm run predeploy:check -w @str-ops/ai-property-map-hub",
+    "dist:win": "npm run dist:win -w @str-ops/desktop",
+    "pack:win": "npm run pack:win -w @str-ops/desktop"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

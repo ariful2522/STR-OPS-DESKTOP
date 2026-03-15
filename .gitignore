@@ -1,0 +1,16 @@
+node_modules/
+dist/
+out/
+coverage/
+.vscode/
+.env
+.env.*
+!.env.example
+*.log
+apps/desktop/build/
+apps/desktop/release/
+apps/desktop-v2/out/
+apps/desktop-v2/web-dist/
+*.exe
+*.blockmap
+*.asar
