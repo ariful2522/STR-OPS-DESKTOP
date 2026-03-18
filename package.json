@@ -8,14 +8,10 @@
     "packages/*"
   ],
   "scripts": {
-    "dev:map-hub": "npm run dev -w @str-ops/ai-property-map-hub",
     "dev:web": "npm run dev:web -w @str-ops/desktop-v2",
     "build:web": "npm run build:web -w @str-ops/desktop-v2",
     "preview:web": "npm run preview:web -w @str-ops/desktop-v2",
-    "build:map-hub": "npm run build -w @str-ops/ai-property-map-hub",
-    "typecheck:web": "npm run typecheck -w @str-ops/desktop-v2",
-    "typecheck:map-hub": "npm run typecheck -w @str-ops/ai-property-map-hub",
-    "predeploy:map-hub": "npm run predeploy:check -w @str-ops/ai-property-map-hub"
+    "typecheck:web": "npm run typecheck -w @str-ops/desktop-v2"
   },
   "engines": {
     "node": ">=20"
